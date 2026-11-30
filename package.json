@@ -4,7 +4,7 @@
   "type": "module",
   "packageManager": "bun",
   "dependencies": {
-    "webbluetooth": "^7.1.0"
+    "webbluetooth": "^7.1.1"
   },
   "devDependencies": {
     "@types/bun": "^1.4.1",
@@ -13,8 +13,8 @@
     "happy-dom": "^21.0.4",
     "receiptline": "^4.0.4",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5",
-    "vitest": "^5.0.5"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   },
   "private": true,
   "scripts": {
